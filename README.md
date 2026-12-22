@@ -4,6 +4,7 @@
 
 Os desafios de projeto são bem práticos, então vou anotar o que eu fizer na prática. 
 Essa é uma simulação de ataque de força bruta de senhas usando o software Medusa e o Kali Linux.
+É importante ressaltar que todos os testes foram feitos em um ambiente controlado, em máquinas vulneráveis minhas.
 
 ---
 # Laboratório
